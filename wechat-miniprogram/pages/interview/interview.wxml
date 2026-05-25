@@ -1,0 +1,33 @@
+<view class="page interview">
+  <view class="eyebrow">Interview Mode</view>
+  <view class="title">{{question.text}}</view>
+  <view class="body hint">{{question.hint}}</view>
+
+  <scroll-view class="conversation" scroll-y>
+    <view wx:if="{{!exchanges.length}}" class="empty">采访记录会出现在这里。你可以打字，也可以按住语音说。</view>
+    <block wx:for="{{exchanges}}" wx:key="index">
+      <view class="message interviewer">
+        <view class="msg-tag">{{item.tag}}</view>
+        <view>{{item.question}}</view>
+      </view>
+      <view class="message user">
+        <view class="msg-tag">你的回答</view>
+        <view>{{item.answer}}</view>
+      </view>
+    </block>
+  </scroll-view>
+
+  <view class="input-card">
+    <textarea value="{{answer}}" bindinput="onInput" auto-height maxlength="-1" placeholder="把你的想法写在这里，口语化也没关系。"></textarea>
+    <view class="voice-row">
+      <button class="voice-btn {{recording ? 'recording' : ''}}" bindtap="toggleRecord">{{recording ? "停止" : "语音"}}</button>
+      <view class="voice-status">{{voiceStatus}}</view>
+    </view>
+  </view>
+
+  <view class="actions">
+    <button class="secondary-btn" bindtap="finish">结束采访</button>
+    <button class="primary-btn" bindtap="next">继续追问</button>
+  </view>
+  <view class="safe-bottom"></view>
+</view>

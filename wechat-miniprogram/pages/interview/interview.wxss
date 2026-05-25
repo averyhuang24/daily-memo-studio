@@ -1,0 +1,91 @@
+.hint {
+  margin-top: 18rpx;
+}
+
+.conversation {
+  height: 40vh;
+  margin: 32rpx 0;
+  padding: 20rpx;
+  border: 1rpx solid #d9e1df;
+  border-radius: 16rpx;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.empty {
+  color: #637176;
+  font-size: 28rpx;
+  line-height: 1.7;
+}
+
+.message {
+  width: 88%;
+  margin-bottom: 18rpx;
+  padding: 20rpx;
+  border-radius: 16rpx;
+  color: #1f2a2e;
+  font-size: 28rpx;
+  line-height: 1.65;
+  background: #fff;
+  border: 1rpx solid #d9e1df;
+}
+
+.message.user {
+  margin-left: 12%;
+  background: #d8f0e2;
+}
+
+.msg-tag {
+  margin-bottom: 8rpx;
+  color: #116d6e;
+  font-size: 22rpx;
+  font-weight: 900;
+}
+
+.input-card {
+  padding: 20rpx;
+  border-radius: 16rpx;
+  background: #fff;
+  border: 1rpx solid #d9e1df;
+}
+
+textarea {
+  width: 100%;
+  min-height: 220rpx;
+  color: #1f2a2e;
+  font-size: 30rpx;
+  line-height: 1.7;
+}
+
+.voice-row {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  margin-top: 18rpx;
+}
+
+.voice-btn {
+  width: 132rpx;
+  height: 72rpx;
+  color: #db6b57;
+  background: rgba(219, 107, 87, 0.1);
+  font-size: 28rpx;
+}
+
+.voice-btn.recording {
+  color: #fff;
+  background: #db6b57;
+}
+
+.voice-status {
+  flex: 1;
+  color: #637176;
+  font-size: 26rpx;
+  line-height: 1.5;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+  margin-top: 24rpx;
+}

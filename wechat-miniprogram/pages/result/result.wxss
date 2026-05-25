@@ -1,0 +1,38 @@
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20rpx;
+  align-items: flex-start;
+}
+
+.small-btn {
+  width: 132rpx;
+  min-height: 72rpx;
+  font-size: 28rpx;
+}
+
+.draft {
+  width: 100%;
+  min-height: 64vh;
+  margin-top: 32rpx;
+  padding: 28rpx;
+  border: 1rpx solid #d9e1df;
+  border-radius: 16rpx;
+  color: #1f2a2e;
+  background: #fff;
+  font-size: 30rpx;
+  line-height: 1.8;
+}
+
+.stats {
+  margin-top: 18rpx;
+  color: #637176;
+  font-size: 26rpx;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+  margin-top: 32rpx;
+}

@@ -1,0 +1,53 @@
+.hint {
+  margin-top: 18rpx;
+}
+
+.style-list {
+  display: grid;
+  gap: 20rpx;
+  margin-top: 34rpx;
+}
+
+.style-card {
+  padding: 28rpx;
+  border: 1rpx solid #d9e1df;
+  border-radius: 16rpx;
+  background: #fff;
+}
+
+.style-card.selected {
+  border-color: #116d6e;
+  background: #d8f0e2;
+}
+
+.style-name {
+  margin-bottom: 10rpx;
+  font-size: 34rpx;
+  font-weight: 900;
+}
+
+.field {
+  margin-top: 34rpx;
+}
+
+.field-label {
+  margin-bottom: 12rpx;
+  font-size: 28rpx;
+  font-weight: 900;
+}
+
+input {
+  min-height: 88rpx;
+  padding: 0 24rpx;
+  border: 1rpx solid #d9e1df;
+  border-radius: 16rpx;
+  background: #fff;
+  font-size: 30rpx;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+  margin-top: 36rpx;
+}

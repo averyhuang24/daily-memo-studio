@@ -1,0 +1,90 @@
+.landing {
+  background: linear-gradient(160deg, #d8f0e2 0%, #fbfaf6 42%, #fff7dd 100%);
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76rpx;
+  height: 76rpx;
+  border-radius: 16rpx;
+  color: #fff;
+  background: #116d6e;
+  font-size: 36rpx;
+  font-weight: 900;
+}
+
+.brand-title {
+  font-size: 34rpx;
+  font-weight: 900;
+}
+
+.brand-sub {
+  margin-top: 6rpx;
+  color: #637176;
+  font-size: 24rpx;
+}
+
+.hero {
+  padding: 84rpx 0 56rpx;
+}
+
+.hero-body {
+  margin-top: 28rpx;
+}
+
+.start-btn {
+  width: 360rpx;
+  margin: 0 auto 72rpx;
+}
+
+.section {
+  padding: 36rpx 0;
+  border-top: 1rpx solid rgba(217, 225, 223, 0.9);
+}
+
+.section-title {
+  margin: 10rpx 0 24rpx;
+  font-size: 40rpx;
+  font-weight: 900;
+}
+
+.stack-card {
+  margin-bottom: 20rpx;
+}
+
+.item-title {
+  margin-bottom: 10rpx;
+  font-size: 32rpx;
+  font-weight: 900;
+}
+
+.flow-item {
+  display: flex;
+  gap: 20rpx;
+  align-items: center;
+  min-height: 92rpx;
+  margin-bottom: 16rpx;
+  padding: 0 24rpx;
+  border-radius: 16rpx;
+  background: #fff;
+}
+
+.flow-item text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 50%;
+  color: #116d6e;
+  background: #d8f0e2;
+  font-weight: 900;
+}

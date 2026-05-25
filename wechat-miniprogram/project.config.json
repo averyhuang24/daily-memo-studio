@@ -1,0 +1,11 @@
+{
+  "appid": "touristappid",
+  "projectname": "Daily Memo Studio",
+  "setting": {
+    "compileHotReLoad": true,
+    "urlCheck": false,
+    "es6": true,
+    "minified": true
+  },
+  "compileType": "miniprogram"
+}

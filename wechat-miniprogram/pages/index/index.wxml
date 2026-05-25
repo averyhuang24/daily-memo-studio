@@ -1,0 +1,43 @@
+<view class="page landing">
+  <view class="brand-row">
+    <view class="brand-mark">D</view>
+    <view>
+      <view class="brand-title">Daily Memo Studio</view>
+      <view class="brand-sub">把每天的想法，整理成值得发布的文字。</view>
+    </view>
+  </view>
+
+  <view class="hero">
+    <view class="eyebrow">Memo to Blog</view>
+    <view class="title">每天记录一点，慢慢看清自己。</view>
+    <view class="body hero-body">记录不是为了把生活写得漂亮，而是给混乱的念头一个出口。很多重要的洞察，最开始都只是一天里的一个情绪、一个问题，或者一次对话。</view>
+  </view>
+
+  <button class="primary-btn start-btn" bindtap="start">Get Started</button>
+
+  <view class="section">
+    <view class="eyebrow">Why Memo</view>
+    <view class="section-title">每日记录的重要性</view>
+    <view class="card stack-card">
+      <view class="item-title">更深入认识自己</view>
+      <view class="body">把脑内反复盘旋的念头写下来，你会更容易看见真正困扰自己的是什么。</view>
+    </view>
+    <view class="card stack-card">
+      <view class="item-title">缓解压力</view>
+      <view class="body">文字能把情绪从一团雾变成可观察的线索，压力也会因此更可处理。</view>
+    </view>
+    <view class="card stack-card">
+      <view class="item-title">积累影响力</view>
+      <view class="body">持续表达会沉淀观点、故事和方法，它们都可能成为连接他人的内容资产。</view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="eyebrow">How It Works</view>
+    <view class="section-title">它如何帮你</view>
+    <view class="flow-item"><text>1</text><view>自由说出今天想表达的内容</view></view>
+    <view class="flow-item"><text>2</text><view>根据你的回答继续动态追问</view></view>
+    <view class="flow-item"><text>3</text><view>选择文风，一键生成 Blog 初稿</view></view>
+  </view>
+  <view class="safe-bottom"></view>
+</view>

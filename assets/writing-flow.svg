@@ -1,0 +1,18 @@
+<svg width="720" height="500" viewBox="0 0 720 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="从采访到写作成文的流程插画">
+  <rect width="720" height="500" rx="32" fill="#FBFAF6"/>
+  <rect x="58" y="70" width="238" height="318" rx="18" fill="#FFFFFF" stroke="#D9E1DF" stroke-width="4"/>
+  <rect x="96" y="118" width="164" height="18" rx="9" fill="#116D6E"/>
+  <rect x="96" y="162" width="124" height="14" rx="7" fill="#F4C95D"/>
+  <rect x="96" y="198" width="150" height="14" rx="7" fill="#D9E1DF"/>
+  <rect x="96" y="232" width="104" height="14" rx="7" fill="#D9E1DF"/>
+  <rect x="96" y="286" width="92" height="42" rx="21" fill="#DB6B57"/>
+  <path d="M346 238C346 192.713 382.713 156 428 156H554C599.287 156 636 192.713 636 238C636 283.287 599.287 320 554 320H534L492 366V320H428C382.713 320 346 283.287 346 238Z" fill="#D8F0E2" stroke="#116D6E" stroke-width="4"/>
+  <circle cx="426" cy="238" r="16" fill="#116D6E"/>
+  <circle cx="492" cy="238" r="16" fill="#F4C95D"/>
+  <circle cx="558" cy="238" r="16" fill="#DB6B57"/>
+  <path d="M304 238H336" stroke="#1F2A2E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M326 226L338 238L326 250" stroke="#1F2A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M118 407C190 432 291 431 364 404C456 370 538 390 606 428" stroke="#116D6E" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="125" cy="407" r="10" fill="#DB6B57"/>
+  <circle cx="604" cy="428" r="10" fill="#F4C95D"/>
+</svg>

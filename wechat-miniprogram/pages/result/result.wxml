@@ -1,0 +1,19 @@
+<view class="page">
+  <view class="top-row">
+    <view>
+      <view class="eyebrow">Draft</view>
+      <view class="title">你的 Blog 初稿</view>
+    </view>
+    <button class="secondary-btn small-btn" bindtap="copy">复制</button>
+  </view>
+
+  <textarea class="draft" value="{{draft}}" bindinput="onDraftInput" maxlength="-1" auto-height></textarea>
+
+  <view class="stats">{{count}} 字 · 约 {{minutes}} 分钟读完</view>
+
+  <view class="actions">
+    <button class="secondary-btn" bindtap="backStyle">调整文风</button>
+    <button class="primary-btn" bindtap="restart">重新开始</button>
+  </view>
+  <view class="safe-bottom"></view>
+</view>

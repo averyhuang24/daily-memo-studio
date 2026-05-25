@@ -1,0 +1,25 @@
+<view class="page">
+  <view class="eyebrow">Voice Picker</view>
+  <view class="title">选择这篇文章的文风</view>
+  <view class="body hint">文风会影响开头、节奏、表达力度和结尾落点。</view>
+
+  <view class="style-list">
+    <block wx:for="{{styles}}" wx:key="id">
+      <view class="style-card {{selectedStyle === item.id ? 'selected' : ''}}" bindtap="selectStyle" data-id="{{item.id}}">
+        <view class="style-name">{{item.name}}</view>
+        <view class="body">{{item.desc}}</view>
+      </view>
+    </block>
+  </view>
+
+  <view class="field">
+    <view class="field-label">标题倾向</view>
+    <input value="{{titleAngle}}" bindinput="onTitleAngle" placeholder="比如：更犀利、更适合公众号、更像小红书" />
+  </view>
+
+  <view class="actions">
+    <button class="secondary-btn" bindtap="back">返回采访</button>
+    <button class="primary-btn" bindtap="generate">生成 Blog</button>
+  </view>
+  <view class="safe-bottom"></view>
+</view>

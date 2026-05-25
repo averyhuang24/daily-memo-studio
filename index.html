@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Memo Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="landing" id="landingPage">
+      <nav class="landing-nav">
+        <div class="brand compact">
+          <div class="brand-mark" aria-hidden="true">D</div>
+          <div>
+            <h1>Daily Memo Studio</h1>
+            <p>把每天的想法，整理成值得发布的文字。</p>
+          </div>
+        </div>
+      </nav>
+
+      <main class="landing-main">
+        <section class="hero-copy">
+          <p class="eyebrow">Memo to Blog</p>
+          <h2>每天记录一点，慢慢看清自己，也让表达变得有影响力。</h2>
+          <p class="hero-text">
+            记录不是为了把生活写得漂亮，而是给混乱的念头一个出口。很多重要的洞察，最开始都只是一天里的一个情绪、一个问题、一次对话，或者一个突然冒出来的“不对劲”。
+          </p>
+        </section>
+
+        <section class="landing-visual" aria-label="产品流程预览">
+          <img src="assets/writing-flow.svg" alt="从每日记录到文章初稿的流程插画" />
+        </section>
+
+        <div class="landing-cta">
+          <button class="primary-btn start-btn" id="startBtn" type="button">Get Started</button>
+        </div>
+
+        <section class="landing-section">
+          <div class="section-heading">
+            <p class="eyebrow">Why Memo</p>
+            <h3>每日记录的重要性</h3>
+          </div>
+          <div class="info-grid">
+            <article>
+              <strong>更深入认识自己</strong>
+              <p>把脑内反复盘旋的念头写下来，你会更容易看见真正困扰自己的是什么。</p>
+            </article>
+            <article>
+              <strong>缓解压力</strong>
+              <p>文字能把情绪从一团雾变成可观察的线索，压力也会因此更可处理。</p>
+            </article>
+            <article>
+              <strong>积累个人影响力</strong>
+              <p>持续表达会沉淀观点、故事和方法，它们都可能成为连接他人的内容资产。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="landing-section">
+          <div class="section-heading">
+            <p class="eyebrow">Pain Points</p>
+            <h3>人们常常卡在这三步</h3>
+          </div>
+          <div class="pain-list">
+            <p><span>01</span> 不知道今天该写什么，明明有很多感受，却抓不住一个主题。</p>
+            <p><span>02</span> 有了选题也不知道怎么展开，写着写着就变成零散片段。</p>
+            <p><span>03</span> 写出来太平，没有开头钩子、情绪张力，也不够适合发布。</p>
+          </div>
+        </section>
+
+        <section class="landing-section workflow-band">
+          <div class="section-heading">
+            <p class="eyebrow">How It Works</p>
+            <h3>Daily Memo Studio 如何工作</h3>
+          </div>
+          <div class="workflow-grid">
+            <div><span>1</span><strong>自由倾倒</strong><p>先回答“今天想表达点什么？”，不用组织语言。</p></div>
+            <div><span>2</span><strong>动态追问</strong><p>系统根据你的回答继续追问故事、观点、读者和边界。</p></div>
+            <div><span>3</span><strong>选择文风</strong><p>你决定文章更温柔、更犀利、更叙事，还是更适合自媒体。</p></div>
+            <div><span>4</span><strong>生成初稿</strong><p>把采访内容重组成一篇可编辑、可复制、可下载的 Blog。</p></div>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <main class="app-shell hidden" id="studioApp">
+      <aside class="sidebar" aria-label="写作流程">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">D</div>
+          <div>
+            <h1>Daily Memo Studio</h1>
+            <p>像采访一样，把想法问出来，再写成文章。</p>
+          </div>
+        </div>
+
+        <img class="flow-art" src="assets/writing-flow.svg" alt="采访到成文的写作流程插画" />
+
+        <ol class="steps" id="steps">
+          <li class="active">采访</li>
+          <li>文风</li>
+          <li>生成</li>
+        </ol>
+
+        <div class="tip-box">
+          <span>今日写作提示</span>
+          <p id="dailyTip">先说真实经历，再说你的新理解。</p>
+        </div>
+      </aside>
+
+      <section class="workspace" aria-live="polite">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Interview Mode</p>
+            <h2 id="panelTitle">今天想表达点什么？</h2>
+          </div>
+          <button class="icon-btn" id="resetBtn" type="button" title="重新开始" aria-label="重新开始">
+            <span aria-hidden="true">↻</span>
+          </button>
+        </header>
+
+        <section class="panel interview-panel" id="interviewPanel">
+          <div class="conversation" id="conversationLog" aria-label="采访对话记录"></div>
+          <div class="question-card">
+            <div class="question-meta">
+              <span id="questionIndex">第 1 轮</span>
+              <span id="questionTag">自由表达</span>
+            </div>
+            <h3 id="questionText">今天想表达点什么？</h3>
+            <p id="questionHint">不用先想标题，也不用组织结构。把脑子里最想说的那团东西先倒出来。</p>
+            <div class="voice-input">
+              <textarea id="answerInput" rows="7" placeholder="比如：我最近总是焦虑，感觉每天都在忙但不知道忙出了什么……"></textarea>
+              <div class="voice-toolbar">
+                <button class="voice-btn" id="voiceBtn" type="button" title="语音输入" aria-label="语音输入">
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3Z"></path>
+                    <path d="M19 11a7 7 0 0 1-14 0"></path>
+                    <path d="M12 18v3"></path>
+                    <path d="M8 21h8"></path>
+                  </svg>
+                </button>
+                <span id="voiceStatus">可打字，也可以语音输入</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-prompts" id="quickPrompts" aria-label="快捷提示"></div>
+
+          <div class="actions">
+            <button class="secondary-btn" id="finishInterviewBtn" type="button">结束采访，选文风</button>
+            <button class="primary-btn" id="nextBtn" type="button">继续追问</button>
+          </div>
+        </section>
+
+        <section class="panel style-panel hidden" id="stylePanel">
+          <div class="section-heading">
+            <p class="eyebrow">Voice Picker</p>
+            <h3>选择这篇文章的文风</h3>
+          </div>
+          <div class="style-grid" id="styleGrid"></div>
+          <label class="field">
+            <span>标题倾向</span>
+            <input id="titleAngle" type="text" placeholder="比如：更犀利、更温柔、更适合小红书、更像公众号长文" />
+          </label>
+          <div class="actions">
+            <button class="secondary-btn" id="backToInterviewBtn" type="button">返回采访</button>
+            <button class="primary-btn" id="generateBtn" type="button">生成 Blog</button>
+          </div>
+        </section>
+
+        <section class="panel output-panel hidden" id="outputPanel">
+          <div class="output-toolbar">
+            <div>
+              <p class="eyebrow">Draft</p>
+              <h3>你的 Blog 初稿</h3>
+            </div>
+            <div class="tool-buttons">
+              <button class="icon-btn" id="copyBtn" type="button" title="复制全文" aria-label="复制全文">⧉</button>
+              <button class="icon-btn" id="downloadBtn" type="button" title="下载 Markdown" aria-label="下载 Markdown">↓</button>
+            </div>
+          </div>
+          <textarea id="blogOutput" class="blog-output" spellcheck="false"></textarea>
+          <div class="stats">
+            <span id="wordCount">0 字</span>
+            <span id="readTime">约 0 分钟读完</span>
+          </div>
+          <div class="actions">
+            <button class="secondary-btn" id="backToStyleBtn" type="button">调整文风</button>
+            <button class="primary-btn" id="regenerateBtn" type="button">重新生成</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
