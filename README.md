@@ -19,8 +19,9 @@
 1. 新建一个 GitHub 仓库。
 2. 把本目录所有文件提交到仓库的 `main` 分支。
 3. 在 GitHub 仓库里进入 `Settings` → `Pages`。
-4. Source 选择 `GitHub Actions`。
-5. 推送后 `.github/workflows/deploy-pages.yml` 会自动发布网站。
+4. Source 选择 `Deploy from a branch`。
+5. Branch 选择 `main`，文件夹选择 `/ (root)`。
+6. 保存后 GitHub 会自动发布网站。
 
 发布成功后，GitHub 会给你一个类似这样的公开地址：
 
